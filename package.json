@@ -1,0 +1,22 @@
+{
+  "name": "my-stagehand-app",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx index.ts",
+    "lint": "tsc"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "github:browserbase/stagehand",
+    "ai": "4",
+    "dotenv": "^16.4.7",
+    "openai": "^6.5.0",
+    "playwright": "^1.56.1",
+    "workers-ai-provider": "^0.7.5",
+    "zod-to-json-schema": "^3.24.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.0.0"
+  }
+}
